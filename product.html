@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SWEETARI — прототип · Карточка товара</title>
+<link rel="stylesheet" href="assets/proto.css">
+</head>
+<body data-nav="catalog">
+
+<div class="frame">
+  <div data-site-header></div>
+
+  <div class="crumbs"><a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a> / Джемперы / Джемпер вязаный ажурный «Лаванда»</div>
+
+  <div class="sec">
+    <div class="cols" style="grid-template-columns:1fr 1fr;">
+
+      <div class="gal">
+        <div class="gal__t">
+          <div class="ph ph--3x4" style="outline:1px solid var(--ink); outline-offset:1px;"><span>1</span></div>
+          <div class="ph ph--3x4"><span>2</span></div>
+          <div class="ph ph--3x4"><span>3</span></div>
+          <div class="ph ph--3x4"><span>▶ ВИДЕО</span></div>
+          <div class="ph ph--3x4"><span>деталь</span></div>
+          <div class="ph ph--3x4"><span>+4</span></div>
+        </div>
+        <div class="ph ph--3x4"><span>ГЛАВНОЕ ФОТО · модель в джемпере, рост и размер указаны ниже</span></div>
+      </div>
+
+      <div class="stack">
+        <div>
+          <div class="tiny muted">SWEETARI · артикул SW-2141</div>
+          <h1 class="h1 mt8">Джемпер вязаный ажурный «Лаванда»</h1>
+          <div class="row small" style="gap:14px;">
+            <span>★★★★★ <b>4,9</b></span>
+            <a href="#reviews" class="muted">1 254 отзыва</a>
+            <span class="muted">90% пишут «в размер»</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="row" style="gap:12px; align-items:baseline;">
+            <div style="font-size:26px; font-weight:700;">4 290 ₽</div>
+            <div class="small muted">или 4 платежа по 1 072 ₽</div>
+          </div>
+          <div class="small mt8 only-auth">За покупку вернём <b>214 бонусов</b> на ваш счёт</div>
+          <div class="small mt8 only-guest"><a href="account.html">Вступите в клуб</a> — и за эту покупку вернётся <b>214 бонусов</b></div>
+        </div>
+
+        <div>
+          <div class="h3">Цвет: <span class="muted" style="font-weight:400;">лаванда</span></div>
+          <div class="row" style="gap:9px;">
+            <i class="sw sw--on" style="width:34px; height:34px;"></i>
+            <i class="sw" style="width:34px; height:34px;"></i>
+            <i class="sw" style="width:34px; height:34px;"></i>
+            <i class="sw" style="width:34px; height:34px;"></i>
+          </div>
+          <div class="tiny muted mt8">Все цвета этой модели — здесь же, страница не перезагружается</div>
+        </div>
+
+        <div>
+          <div class="row" style="justify-content:space-between;">
+            <div class="h3 mb0">Размер</div>
+            <a class="small" href="#sizes">Замеры и таблица размеров</a>
+          </div>
+          <div class="row mt8" style="gap:8px;">
+            <span class="chip">44-46</span>
+            <span class="chip chip--on">48-50</span>
+            <span class="chip">52-54</span>
+            <span class="chip chip--off">56-58</span>
+          </div>
+          <div class="small muted mt8">56-58 закончился · <a href="#">сообщить о поступлении</a></div>
+        </div>
+
+        <div class="row">
+          <button class="btn btn--fill" style="flex:1 1 200px;">Добавить в корзину</button>
+          <button class="btn" style="flex:0 0 auto;">♡ В избранное</button>
+        </div>
+        <div class="tiny muted only-guest" style="margin-top:-4px;">Избранное сохранится в этом браузере. Войдите — и оно будет с вами на любом устройстве.</div>
+
+        <div class="bd">
+          <div class="opt on">
+            <div class="opt__r"></div>
+            <div class="opt__b">
+              <b>Пункт выдачи Ozon</b>
+              <div class="small muted">послезавтра, 1 сентября · 83 000 пунктов по стране</div>
+              <div class="small">В пунктах с примерочной можно померить и отказаться, если не подошло</div>
+            </div>
+            <div class="opt__p">бесплатно</div>
+          </div>
+          <div class="opt">
+            <div class="opt__r"></div>
+            <div class="opt__b"><b>Курьером до двери</b><div class="small muted">2 сентября</div></div>
+            <div class="opt__p">390 ₽</div>
+          </div>
+          <div class="opt">
+            <div class="opt__r"></div>
+            <div class="opt__b"><b>Почта России</b><div class="small muted">5–10 сентября</div></div>
+            <div class="opt__p">290 ₽</div>
+          </div>
+        </div>
+
+        <div class="kv">
+          <dt>Оплата</dt><dd>картой или через СБП · чек придёт на почту и в СМС</dd>
+          <dt>Возврат</dt><dd>14 дней, заявка оформляется онлайн</dd>
+          <dt>Наличие</dt><dd>в наличии, отправим в течение дня</dd>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec" id="sizes">
+    <h2 class="h-sec">Замеры изделия</h2>
+    <div class="tblwrap">
+      <table class="tbl tbl--zebra">
+        <tr><th>Размер</th><th>Длина изделия</th><th>Полуобхват груди</th><th>Длина рукава</th><th>Ширина плеча</th></tr>
+        <tr><td>44-46</td><td>58 см</td><td>48 см</td><td>21 см</td><td>39 см</td></tr>
+        <tr><td>48-50</td><td>60 см</td><td>52 см</td><td>22 см</td><td>41 см</td></tr>
+        <tr><td>52-54</td><td>62 см</td><td>56 см</td><td>23 см</td><td>43 см</td></tr>
+        <tr><td>56-58</td><td>64 см</td><td>60 см</td><td>24 см</td><td>45 см</td></tr>
+      </table>
+    </div>
+    <div class="g g2 mt16">
+      <div class="card">
+        <div class="h3">Как снять мерки</div>
+        <div class="small muted">Возьмите вещь, которая хорошо сидит, разложите на ровной поверхности и измерьте по тем же точкам, что в таблице. Это точнее, чем измерять себя.</div>
+      </div>
+      <div class="card">
+        <div class="h3">Свободная посадка</div>
+        <div class="small muted">Модель вяжется с припуском. Если вы между размерами и любите плотную посадку — берите меньший.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2 class="h-sec">Как сидит на разных женщинах<small>Одна и та же вещь — на трёх фигурах</small></h2>
+    <div class="g g3">
+      <div class="card">
+        <div class="ph ph--3x4 mb12"><span>ФОТО · женщина 44 размера</span></div>
+        <div class="small"><b>Ольга</b> · рост 162 см · 88-72-96</div>
+        <div class="small muted">Надет размер <b>44-46</b></div>
+        <div class="small mt8">«Сидит точно по фигуре, рукав до локтя».</div>
+      </div>
+      <div class="card">
+        <div class="ph ph--3x4 mb12"><span>ФОТО · женщина 48 размера</span></div>
+        <div class="small"><b>Марина</b> · рост 168 см · 100-84-108</div>
+        <div class="small muted">Надет размер <b>48-50</b></div>
+        <div class="small mt8">«Свободно в плечах, не тянет в груди».</div>
+      </div>
+      <div class="card">
+        <div class="ph ph--3x4 mb12"><span>ФОТО · женщина 52 размера</span></div>
+        <div class="small"><b>Ирина</b> · рост 170 см · 110-94-118</div>
+        <div class="small muted">Надет размер <b>52-54</b></div>
+        <div class="small mt8">«Взяла свой размер, длина закрывает бедро».</div>
+      </div>
+    </div>
+    <div class="card card--fill mt16">
+      <div class="h3">Параметры модели на главных фото</div>
+      <div class="small muted mb0">Рост 168 см · параметры 90-74-98 · на фото размер 48-50</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2 class="h-sec">О вашем джемпере<small>Паспорт изделия — всё, что мы о нём знаем</small></h2>
+    <div class="g g2">
+      <div class="stack">
+        <div class="card">
+          <div class="h3">Пряжа и состав</div>
+          <div class="small muted">Хлопок 50%, акрил 50%. Пряжа [производитель], плотность вязки [значение]. Нить мягкая, не колется, держит форму после стирок.</div>
+        </div>
+        <div class="card">
+          <div class="h3">Как ощущается</div>
+          <div class="small muted">Лёгкий, дышащий, не электризуется. Подходит для межсезонья и прохладного лета.</div>
+        </div>
+        <div class="card">
+          <div class="h3">Посадка</div>
+          <div class="small muted">Прямой силуэт с небольшим припуском. Рукав до локтя. Не облегает живот.</div>
+        </div>
+      </div>
+      <div class="stack">
+        <div class="card">
+          <div class="h3">Уход</div>
+          <div class="kv">
+            <dt>Стирка</dt><dd>деликатная, 30°, без отжима</dd>
+            <dt>Сушка</dt><dd>горизонтально, на полотенце</dd>
+            <dt>Глажка</dt><dd>через ткань, 110°</dd>
+            <dt>Хранение</dt><dd>сложенным, не на вешалке</dd>
+          </div>
+        </div>
+        <div class="card">
+          <div class="h3">Если появились катышки</div>
+          <div class="small muted">Снимите машинкой для катышков на минимальной мощности, разложив вещь на ровной поверхности. Не тяните ткань.</div>
+        </div>
+        <div class="card">
+          <div class="ph ph--16x9 mb12"><span>▶ КОРОТКОЕ ВИДЕО · как вещь выглядит в движении</span></div>
+          <div class="small muted mb0">История модели — [текст даёт бренд]</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec" id="reviews">
+    <div class="sec__head">
+      <h2 class="h-sec">Отзывы</h2>
+      <div class="row small">
+        <span><b style="font-size:18px;">4,9</b> из 5</span>
+        <span class="muted">1 254 отзыва</span>
+      </div>
+    </div>
+
+    <div class="g g3 mb12">
+      <div class="card">
+        <div class="h3">Как оценивают посадку</div>
+        <div class="small">Маломерит — 4%</div>
+        <div class="bar mb8" style="margin-top:4px;"><i style="width:4%"></i></div>
+        <div class="small">Соответствует размеру — 90%</div>
+        <div class="bar mb8" style="margin-top:4px;"><i style="width:90%"></i></div>
+        <div class="small">Большемерит — 6%</div>
+        <div class="bar" style="margin-top:4px;"><i style="width:6%"></i></div>
+      </div>
+      <div class="card">
+        <div class="h3">Чаще всего пишут</div>
+        <div class="row" style="gap:6px;">
+          <span class="tag">приятный на ощупь</span><span class="tag">не линяет</span>
+          <span class="tag">держит форму</span><span class="tag">хорошо сидит</span><span class="tag">удобно носить</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="h3">Фото покупательниц</div>
+        <div class="row" style="gap:8px;">
+          <div class="ph" style="width:56px; height:70px;"><span>ФОТО</span></div>
+          <div class="ph" style="width:56px; height:70px;"><span>ФОТО</span></div>
+          <div class="ph" style="width:56px; height:70px;"><span>+38</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stack">
+      <div class="card">
+        <div class="row" style="justify-content:space-between;">
+          <div class="small b">★★★★★ Марина · 16 августа</div>
+          <div class="tiny muted">Размер 48-50 · рост 165 см</div>
+        </div>
+        <p class="small" style="margin:8px 0 0;">«Мне всё понравилось. Цвет, качество. Отлично выглядит, села идеально.»</p>
+      </div>
+      <div class="card">
+        <div class="row" style="justify-content:space-between;">
+          <div class="small b">★★★★★ Ирина · 11 августа</div>
+          <div class="tiny muted">Размер 52-54 · рост 170 см</div>
+        </div>
+        <p class="small" style="margin:8px 0 0;">«Пережила уже не одну стирку и совершенно не поменяла ни цвет, ни форму. Рекомендую.»</p>
+      </div>
+      <div class="card">
+        <div class="row" style="justify-content:space-between;">
+          <div class="small b">★★★★☆ Ольга · 3 августа</div>
+          <div class="tiny muted">Размер 44-46 · рост 160 см</div>
+        </div>
+        <p class="small" style="margin:8px 0 0;">«Приятно на ощупь, хорошо сидит. Взяла свой размер — не ошиблась. Рукав чуть длиннее, чем ожидала.»</p>
+      </div>
+    </div>
+
+    <div class="row mt16">
+      <button class="btn">Показать все 1 254 отзыва</button>
+      <button class="btn btn--fill only-auth">Оставить отзыв</button>
+      <a class="btn only-guest" href="account.html">Войдите, чтобы оставить отзыв</a>
+    </div>
+    <div class="small muted mt8 only-auth">За отзыв с фото начислим бонусы на счёт</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head">
+      <h2 class="h-sec">С чем носить<small>Готовые образы с этой вещью</small></h2>
+      <a class="btn btn--sm" href="looks.html">Все образы →</a>
+    </div>
+    <div class="g g3">
+      <a class="card" href="looks.html" style="text-decoration:none; color:inherit;">
+        <div class="ph ph--3x4 mb12"><span>ФОТО ОБРАЗА</span></div>
+        <div class="b">С прямыми джинсами</div>
+        <div class="small muted mt8">3 вещи · 11 480 ₽</div>
+        <div class="btn btn--sm btn--block mt12">Открыть образ</div>
+      </a>
+      <a class="card" href="looks.html" style="text-decoration:none; color:inherit;">
+        <div class="ph ph--3x4 mb12"><span>ФОТО ОБРАЗА</span></div>
+        <div class="b">С юбкой миди</div>
+        <div class="small muted mt8">2 вещи · 8 190 ₽</div>
+        <div class="btn btn--sm btn--block mt12">Открыть образ</div>
+      </a>
+      <a class="card" href="looks.html" style="text-decoration:none; color:inherit;">
+        <div class="ph ph--3x4 mb12"><span>ФОТО ОБРАЗА</span></div>
+        <div class="b">Со светлыми брюками</div>
+        <div class="small muted mt8">2 вещи · 7 380 ₽</div>
+        <div class="btn btn--sm btn--block mt12">Открыть образ</div>
+      </a>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2 class="h-sec">Похожие модели</h2>
+    <div class="strip">
+      <div class="prod"><div class="prod__img"><span class="prod__fav">♡</span><div class="ph ph--3x4"><span>ФОТО</span></div></div>
+        <div class="prod__b"><a class="prod__name" href="product.html" style="color:inherit;">Джемпер тонкий вязаный «Шалфей»</a><div class="prod__price">4 590 ₽</div></div></div>
+      <div class="prod"><div class="prod__img"><span class="prod__fav">♡</span><div class="ph ph--3x4"><span>ФОТО</span></div></div>
+        <div class="prod__b"><a class="prod__name" href="product.html" style="color:inherit;">Джемпер с коротким рукавом «Пудра»</a><div class="prod__price">3 990 ₽</div></div></div>
+      <div class="prod"><div class="prod__img"><span class="prod__fav">♡</span><div class="ph ph--3x4"><span>ФОТО</span></div></div>
+        <div class="prod__b"><a class="prod__name" href="product.html" style="color:inherit;">Топ вязаный «Молоко»</a><div class="prod__price">2 890 ₽</div></div></div>
+      <div class="prod"><div class="prod__img"><span class="prod__fav">♡</span><div class="ph ph--3x4"><span>ФОТО</span></div></div>
+        <div class="prod__b"><a class="prod__name" href="product.html" style="color:inherit;">Джемпер в полоску «Море»</a><div class="prod__price">4 190 ₽</div></div></div>
+      <div class="prod"><div class="prod__img"><span class="prod__fav">♡</span><div class="ph ph--3x4"><span>ФОТО</span></div></div>
+        <div class="prod__b"><a class="prod__name" href="product.html" style="color:inherit;">Джемпер нарядный «Жемчуг»</a><div class="prod__price">5 290 ₽</div></div></div>
+    </div>
+  </div>
+
+  <div data-site-footer></div>
+</div>
+
+<script src="assets/proto.js"></script>
+</body>
+</html>

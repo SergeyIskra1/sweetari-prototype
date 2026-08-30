@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SWEETARI — прототип · Заказ принят</title>
+<link rel="stylesheet" href="assets/proto.css">
+</head>
+<body data-nav="">
+
+<div class="frame">
+  <div data-site-header></div>
+
+  <div class="sec">
+    <div class="card" style="border-color:var(--ink); border-width:2px;">
+      <div class="row" style="justify-content:space-between;">
+        <div>
+          <h1 class="h1">Спасибо! Заказ SW-10482 оплачен</h1>
+          <div class="small muted">30 августа, 22:14 · 7 480 ₽ · 2 товара</div>
+        </div>
+        <div class="row">
+          <a class="btn" href="order.html">Отследить заказ</a>
+          <a class="btn btn--fill only-auth" href="account.html">В личный кабинет</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2 class="h-sec">Что будет дальше</h2>
+    <div class="steps">
+      <div>
+        <div class="up">Сегодня</div>
+        <div class="small">Соберём и упакуем заказ</div>
+      </div>
+      <div>
+        <div class="up">Завтра</div>
+        <div class="small">Передадим в Ozon, придёт СМС с номером отслеживания</div>
+      </div>
+      <div>
+        <div class="up">1 сентября</div>
+        <div class="small">Заказ приедет в пункт выдачи, придёт код для получения</div>
+      </div>
+      <div>
+        <div class="up">До 15 сентября</div>
+        <div class="small">Заказ ждёт вас в пункте 14 дней</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="cols" style="grid-template-columns:1fr 1fr;">
+      <div class="card">
+        <div class="h2">Куда приедет</div>
+        <div class="b">Ozon · ул. Ленина, 42</div>
+        <div class="small muted mt8">Ежедневно 09:00–21:00 · 1-й этаж, вход со двора</div>
+        <div class="row mt12" style="gap:6px;">
+          <span class="tag">есть примерочная</span>
+          <span class="tag">хранение 14 дней</span>
+        </div>
+        <div class="small mt12">
+          В пункте можно примерить и отказаться полностью или частично —
+          деньги за то, что не подошло, вернутся автоматически.
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="h2">Документы и чек</div>
+        <div class="kv">
+          <dt>Чек</dt><dd>отправлен на anna@example.ru и в СМС</dd>
+          <dt>Оплата</dt><dd>СБП · 7 480 ₽</dd>
+          <dt>Получатель</dt><dd>Анна Смирнова, +7 999 000-00-00</dd>
+        </div>
+        <div class="small muted mt12 only-auth">За этот заказ начислим 399 бонусов после получения</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec only-guest">
+    <div class="card card--fill">
+      <div class="g g2" style="align-items:center;">
+        <div>
+          <div class="h2 mb8">Придумайте пароль — и заказ будет в личном кабинете</div>
+          <div class="small muted">
+            Сможете следить за доставкой, оформлять возврат в один клик,
+            копить бонусы и не вводить адрес заново. Заказ уже привязан к вашему телефону.
+          </div>
+        </div>
+        <div>
+          <div class="fld fld--lbl mb12"><b>Пароль</b>••••••••</div>
+          <button class="btn btn--fill btn--block">Создать кабинет</button>
+          <div class="small muted mt8 center">Или отслеживайте заказ по номеру SW-10482</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec only-auth">
+    <div class="card card--fill">
+      <div class="row" style="justify-content:space-between;">
+        <div>
+          <div class="b">Заказ уже в вашем кабинете</div>
+          <div class="small muted">Статус доставки будет обновляться автоматически</div>
+        </div>
+        <a class="btn" href="order.html">Открыть заказ</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec__head">
+      <h2 class="h-sec">Возможно, подойдёт к заказу</h2>
+      <a class="btn btn--sm" href="catalog.html">В каталог →</a>
+    </div>
+    <div class="strip">
+      <div class="prod"><div class="prod__img"><div class="ph ph--3x4"><span>ФОТО</span></div></div>
+        <div class="prod__b"><a class="prod__name" href="product.html" style="color:inherit;">Топ вязаный «Молоко»</a><div class="prod__price">2 890 ₽</div></div></div>
+      <div class="prod"><div class="prod__img"><div class="ph ph--3x4"><span>ФОТО</span></div></div>
+        <div class="prod__b"><a class="prod__name" href="product.html" style="color:inherit;">Джемпер «Графит»</a><div class="prod__price">4 490 ₽</div></div></div>
+      <div class="prod"><div class="prod__img"><div class="ph ph--3x4"><span>ФОТО</span></div></div>
+        <div class="prod__b"><a class="prod__name" href="product.html" style="color:inherit;">Кардиган «Молоко»</a><div class="prod__price">5 900 ₽</div></div></div>
+      <div class="prod"><div class="prod__img"><div class="ph ph--3x4"><span>ФОТО</span></div></div>
+        <div class="prod__b"><a class="prod__name" href="product.html" style="color:inherit;">Джемпер «Море»</a><div class="prod__price">4 190 ₽</div></div></div>
+    </div>
+  </div>
+
+  <div data-site-footer></div>
+</div>
+
+<script src="assets/proto.js"></script>
+</body>
+</html>

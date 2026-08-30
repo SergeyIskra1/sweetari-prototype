@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SWEETARI — прототип · Личный кабинет</title>
+<link rel="stylesheet" href="assets/proto.css">
+</head>
+<body data-nav="">
+
+<div class="frame">
+  <div data-site-header></div>
+
+  <!-- ГОСТЬ -->
+  <div class="only-guest">
+    <div class="crumbs"><a href="index.html">Главная</a> / Вход и регистрация</div>
+
+    <div class="sec">
+      <div class="cols" style="grid-template-columns:1fr 1fr;">
+
+        <div class="card">
+          <div class="h2">Вход</div>
+          <div class="fld fld--lbl mb12"><b>E-mail или телефон</b>anna@example.ru</div>
+          <div class="fld fld--lbl"><b>Пароль</b>••••••••</div>
+          <div class="row mt16">
+            <button class="btn btn--fill">Войти</button>
+            <a class="small muted" href="#">Забыли пароль?</a>
+          </div>
+          <hr class="rule">
+          <div class="h3">Или войти по коду из СМС</div>
+          <div class="row" style="gap:8px;">
+            <div class="fld" style="flex:1 1 0;">+7 999 000-00-00</div>
+            <button class="btn btn--sm">Прислать код</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="h2">Регистрация</div>
+          <div class="fld fld--lbl mb12"><b>Имя</b>Анна</div>
+          <div class="fld fld--lbl mb12"><b>E-mail</b>anna@example.ru</div>
+          <div class="fld fld--lbl mb12"><b>Телефон</b>+7 999 000-00-00</div>
+          <div class="fld fld--lbl mb12"><b>Дата рождения</b>дд.мм.гггг</div>
+          <div class="chk"><i class="on">✓</i><span class="tiny">Согласна с политикой обработки персональных данных</span></div>
+          <div class="chk"><i class="on">✓</i><span class="tiny">Хочу получать письма о новинках и поступлениях</span></div>
+          <button class="btn btn--fill btn--block mt12">Зарегистрироваться</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <h2 class="h-sec">Что даёт кабинет</h2>
+      <div class="g g4">
+        <div class="tile"><div class="up mb8">Клуб и бонусы</div><div class="small muted">Возврат части суммы бонусами, уровни и привилегии, подарок на день рождения.</div></div>
+        <div class="tile"><div class="up mb8">История заказов</div><div class="small muted">Все покупки в одном месте, повтор заказа в один клик.</div></div>
+        <div class="tile"><div class="up mb8">Возврат за минуту</div><div class="small muted">Заявка на возврат или обмен оформляется прямо из заказа.</div></div>
+        <div class="tile"><div class="up mb8">Мои размеры</div><div class="small muted">Сохранённые параметры — сайт сам подскажет ваш размер.</div></div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="card card--fill">
+        <div class="row" style="justify-content:space-between;">
+          <div>
+            <div class="b">Заказывали без регистрации?</div>
+            <div class="small muted">Отследить заказ можно по его номеру и телефону — без входа в кабинет</div>
+          </div>
+          <a class="btn" href="order.html">Отследить заказ</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- АВТОРИЗОВАН -->
+  <div class="only-auth">
+    <div class="crumbs"><a href="index.html">Главная</a> / Личный кабинет</div>
+
+    <div class="sec">
+      <div class="cols cols--acc">
+
+        <div>
+          <div class="accmenu">
+            <a href="account.html" class="on">Обзор</a>
+            <a href="order.html">Заказы</a>
+            <a href="account.html">Мой клуб</a>
+            <a href="account.html">Избранное</a>
+            <a href="return.html">Возвраты и обмен</a>
+            <a href="account.html">Мои размеры</a>
+            <a href="account.html">Адреса</a>
+            <a href="account.html">Данные и пароль</a>
+            <a href="index.html">Выйти</a>
+          </div>
+        </div>
+
+        <div class="stack">
+          <div>
+            <h1 class="h1">Здравствуйте, Юлия</h1>
+            <div class="small muted">Вы с нами с марта 2026 · 6 заказов</div>
+          </div>
+
+          <div class="card">
+            <div class="row" style="justify-content:space-between;">
+              <div class="h2 mb0">Текущий заказ</div>
+              <a class="small" href="order.html">Подробнее →</a>
+            </div>
+            <div class="row row--top mt12">
+              <div class="ph" style="width:64px; aspect-ratio:3/4; flex:0 0 auto;"><span>ФОТО</span></div>
+              <div style="flex:1 1 200px;">
+                <div class="b">Заказ SW-10482 · 2 товара</div>
+                <div class="small muted">Оплачен 30 августа · 7 480 ₽</div>
+                <div class="row mt8" style="gap:6px;">
+                  <span class="tag tag--ink">В пути</span>
+                  <span class="tag">Прибудет 1 сентября</span>
+                </div>
+              </div>
+              <a class="btn btn--sm" href="order.html">Отследить</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="h2">Мой клуб</div>
+            <div class="row mb12" style="justify-content:space-between;">
+              <div>
+                <div class="b">Уровень: <span class="tag tag--ink">Уровень 1</span></div>
+                <div class="small muted mt8">До следующего уровня — ещё N ₽ покупок</div>
+              </div>
+              <div style="text-align:right;">
+                <div style="font-size:24px; font-weight:700;">1 240</div>
+                <div class="tiny muted">бонусов на счету</div>
+              </div>
+            </div>
+            <div class="bar mb12"><i style="width:38%"></i></div>
+
+            <div class="g g3">
+              <div class="tile"><div class="up mb8">Уровень 1</div><div class="small muted">N% бонусами · подарок на день рождения</div></div>
+              <div class="tile"><div class="up mb8">Уровень 2</div><div class="small muted">N% бонусами · ранний доступ к коллекциям</div></div>
+              <div class="tile"><div class="up mb8">Уровень 3</div><div class="small muted">N% бонусами · бесплатная доставка · помощь с подбором</div></div>
+            </div>
+
+            <div class="h3 mt16">История бонусов</div>
+            <div class="tblwrap">
+              <table class="tbl">
+                <tr><th>Дата</th><th>Событие</th><th>Бонусы</th><th>Осталось</th></tr>
+                <tr><td>30.08</td><td>Списано при оплате заказа SW-10482</td><td>−500</td><td>1 240</td></tr>
+                <tr><td>12.08</td><td>Отзыв с фото</td><td>+150</td><td>1 740</td></tr>
+                <tr><td>05.08</td><td>Заказ SW-10391 получен</td><td>+420</td><td>1 590</td></tr>
+                <tr><td>14.03</td><td>Регистрация в клубе</td><td>+300</td><td>300</td></tr>
+              </table>
+            </div>
+          </div>
+
+          <div class="g g2">
+            <div class="card">
+              <div class="row" style="justify-content:space-between;">
+                <div class="h2 mb0">Избранное · 7</div>
+                <a class="small" href="catalog.html">Всё →</a>
+              </div>
+              <div class="row mt12" style="gap:8px;">
+                <div class="ph" style="width:58px; aspect-ratio:3/4;"><span>ФОТО</span></div>
+                <div class="ph" style="width:58px; aspect-ratio:3/4;"><span>ФОТО</span></div>
+                <div class="ph" style="width:58px; aspect-ratio:3/4;"><span>ФОТО</span></div>
+                <div class="ph" style="width:58px; aspect-ratio:3/4;"><span>+4</span></div>
+              </div>
+              <div class="small muted mt12">По двум вещам снова появился ваш размер</div>
+            </div>
+
+            <div class="card">
+              <div class="h2">Мои размеры</div>
+              <div class="kv">
+                <dt>Обычно беру</dt><dd>48-50</dd>
+                <dt>Рост</dt><dd>168 см</dd>
+                <dt>Грудь / талия / бёдра</dt><dd>100 / 84 / 108</dd>
+              </div>
+              <div class="small muted mt12">В каталоге отмечаем, есть ли ваш размер в наличии</div>
+              <button class="btn btn--sm mt12">Изменить</button>
+            </div>
+          </div>
+
+          <div class="g g2">
+            <div class="card">
+              <div class="h2">Адреса</div>
+              <div class="opt on">
+                <div class="opt__r"></div>
+                <div class="opt__b">
+                  <b>Ozon · ул. Ленина, 42</b>
+                  <div class="small muted">Пункт выдачи, сохранён как основной</div>
+                </div>
+              </div>
+              <div class="opt">
+                <div class="opt__r"></div>
+                <div class="opt__b"><b>г. Москва, ул. Садовая, 15, кв. 7</b><div class="small muted">Для курьера</div></div>
+              </div>
+              <button class="btn btn--sm mt12">Добавить адрес</button>
+            </div>
+
+            <div class="card">
+              <div class="h2">Данные</div>
+              <div class="kv">
+                <dt>Имя</dt><dd>Юлия К.</dd>
+                <dt>Телефон</dt><dd>+7 999 000-00-00</dd>
+                <dt>E-mail</dt><dd>julia@example.ru</dd>
+                <dt>Дата рождения</dt><dd>14 июня</dd>
+              </div>
+              <div class="small muted mt12">В день рождения начислим подарочные бонусы</div>
+              <button class="btn btn--sm mt12">Изменить</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="row" style="justify-content:space-between;">
+              <div class="h2 mb0">История заказов</div>
+              <a class="small" href="order.html">Все заказы →</a>
+            </div>
+            <div class="tblwrap mt12">
+              <table class="tbl">
+                <tr><th>Заказ</th><th>Дата</th><th>Статус</th><th>Сумма</th><th></th></tr>
+                <tr><td>SW-10482</td><td>30.08.2026</td><td>В пути</td><td>7 480 ₽</td><td><a href="order.html">Отследить</a></td></tr>
+                <tr><td>SW-10391</td><td>05.08.2026</td><td>Получен</td><td>8 900 ₽</td><td><a href="return.html">Вернуть</a></td></tr>
+                <tr><td>SW-10203</td><td>19.06.2026</td><td>Получен</td><td>4 290 ₽</td><td><a href="#">Повторить</a></td></tr>
+                <tr><td>SW-10088</td><td>02.05.2026</td><td>Возврат оформлен</td><td>3 690 ₽</td><td><a href="return.html">Смотреть</a></td></tr>
+              </table>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div data-site-footer></div>
+</div>
+
+<script src="assets/proto.js"></script>
+</body>
+</html>

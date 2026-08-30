@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SWEETARI — схема логистики (служебная)</title>
+<link rel="stylesheet" href="assets/proto.css">
+</head>
+<body data-nav="">
+
+<div class="frame">
+
+  <div class="sec" style="padding:0; border-bottom:0;">
+    <div class="topbar">
+      <span><b>СЛУЖЕБНАЯ СХЕМА</b></span>
+      <span>Это не страница сайта. Покупатель её не видит.</span>
+      <span class="topbar__spacer"></span>
+      <span>Логистика заказов Sweetari через Ozon Доставку</span>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h1 class="h1">Как ходит заказ: туда и обратно</h1>
+    <p class="small muted" style="max-width:760px;">
+      Схема показывает, кто и что делает на каждом шаге — покупатель, сайт, вы и Ozon.
+      Внизу страницы — что требуется от вас организационно, чтобы это заработало.
+    </p>
+  </div>
+
+  <div class="sec">
+    <h2 class="h-sec">Путь заказа: от кнопки «Оплатить» до пункта выдачи</h2>
+
+    <div class="lane">
+      <div class="lane__h">Покупатель</div>
+      <div class="lane__b">
+        <div class="step"><b>Выбирает пункт выдачи</b>На карте, с фильтром «с примерочной»</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Оплачивает онлайн</b>Карта, СБП или Ozon Pay</div>
+        <div class="arr">→</div>
+        <div class="step step--soft"><b>Получает чек</b>На почту и в СМС</div>
+      </div>
+    </div>
+
+    <div class="lane" style="border-top:0;">
+      <div class="lane__h">Сайт Sweetari</div>
+      <div class="lane__b">
+        <div class="step"><b>Создаёт заказ</b>Присваивает номер, резервирует размер</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Списывает бонусы</b>Если покупатель их применил</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Передаёт заказ в Ozon</b>Через Seller API, заказ появляется в кабинете продавца</div>
+      </div>
+    </div>
+
+    <div class="lane" style="border-top:0;">
+      <div class="lane__h">Вы — Sweetari</div>
+      <div class="lane__b">
+        <div class="step"><b>Видите новый заказ</b>В панели сайта и в кабинете Ozon</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Собираете и упаковываете</b>С одного из ваших складов</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Печатаете этикетку</b>PDF из Ozon, 58×40 или 120×75 мм</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Передаёте Ozon</b>Курьер забирает или отвозите в точку приёма</div>
+      </div>
+    </div>
+
+    <div class="lane" style="border-top:0;">
+      <div class="lane__h">Ozon</div>
+      <div class="lane__b">
+        <div class="step"><b>Забирает отправление</b>По расписанию</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Везёт в город покупателя</b>Своей логистикой</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Кладёт в пункт выдачи</b>Присылает покупателю код</div>
+      </div>
+    </div>
+
+    <div class="lane" style="border-top:0;">
+      <div class="lane__h">Покупатель получает</div>
+      <div class="lane__b">
+        <div class="step"><b>Приходит с кодом</b>СМС с номером и кодом получения</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Меряет в примерочной</b>Только в пунктах, где она есть</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Забирает</b>Полностью или только то, что подошло</div>
+      </div>
+    </div>
+
+    <div class="card card--fill mt16">
+      <div class="small mb0">
+        Статусы, которые видит покупатель на сайте:
+        <b>Оплачен → Создан → В сборке → Передан в доставку → В пути → Ожидает получения → Получен.</b>
+        Приходят от Ozon и обновляются автоматически.
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2 class="h-sec">Возврат · Сценарий 1: отказ прямо в пункте выдачи</h2>
+
+    <div class="lane">
+      <div class="lane__h">Покупатель</div>
+      <div class="lane__b">
+        <div class="step"><b>Померил в примерочной</b>Не подошёл размер или цвет</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Отказывается</b>От всего заказа или от части вещей</div>
+        <div class="arr">→</div>
+        <div class="step step--soft"><b>Заявку не пишет</b>Ничего заполнять не нужно</div>
+      </div>
+    </div>
+
+    <div class="lane" style="border-top:0;">
+      <div class="lane__h">Ozon</div>
+      <div class="lane__b">
+        <div class="step"><b>Фиксирует отказ</b>Позиция уходит в статус «Отменено»</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Забирает вещь</b>Отправление уезжает обратно</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Возвращает деньги покупателю</b>За то, от чего отказались</div>
+      </div>
+    </div>
+
+    <div class="lane" style="border-top:0;">
+      <div class="lane__h">Сайт и вы</div>
+      <div class="lane__b">
+        <div class="step"><b>Статус меняется сам</b>«Частичный отказ» или «Возврат»</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Товар возвращается в наличие</b>Размер снова доступен к покупке</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Бонусы пересчитываются</b>Списанные возвращаются на счёт</div>
+      </div>
+    </div>
+
+    <div class="card mt16">
+      <div class="h3">Что здесь надо уточнить в договоре с Ozon</div>
+      <div class="small muted mb0">
+        Куда физически едет невыкупленная вещь — на ваш склад или на склад Ozon — зависит от условий
+        подключения. На маркетплейсе с октября 2025 невыкупы уходят на склад Ozon автоматически.
+        Для заказов собственного магазина этот пункт нужно зафиксировать письменно при подключении.
+        Отдельно: последнюю милю Ozon списывает и при невыкупе — это надо закладывать в цену.
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2 class="h-sec">Возврат · Сценарий 2: забрал домой и передумал</h2>
+
+    <div class="lane">
+      <div class="lane__h">Покупатель</div>
+      <div class="lane__b">
+        <div class="step"><b>Открывает заказ</b>В кабинете или по номеру заказа</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Отмечает вещи</b>Можно вернуть только часть</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Выбирает причину</b>И что хочет: деньги или обмен</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Отправляет заявку</b>14 дней с получения</div>
+      </div>
+    </div>
+
+    <div class="lane" style="border-top:0;">
+      <div class="lane__h">Вы — Sweetari</div>
+      <div class="lane__b">
+        <div class="step"><b>Видите заявку</b>В панели управления, приходит уведомление</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Согласовываете</b>Или задаёте вопрос покупателю прямо в заявке</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Даёте инструкцию</b>Куда и как отправить вещь</div>
+      </div>
+    </div>
+
+    <div class="lane" style="border-top:0;">
+      <div class="lane__h">Обратная дорога</div>
+      <div class="lane__b">
+        <div class="step"><b>Отправляет вещь</b>Пункт выдачи, курьер или почта</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Вещь едет к вам</b>Отслеживается</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Проверяете вид и бирки</b>Принимаете возврат</div>
+      </div>
+    </div>
+
+    <div class="lane" style="border-top:0;">
+      <div class="lane__h">Деньги</div>
+      <div class="lane__b">
+        <div class="step"><b>Возврат на карту</b>Кнопкой в панели управления, до 10 дней</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Чек возврата</b>Уходит в налоговую автоматически</div>
+        <div class="arr">→</div>
+        <div class="step"><b>Бонусы пересчитываются</b>Списанные вернутся, начисленные снимутся</div>
+        <div class="arr">→</div>
+        <div class="step step--soft"><b>Или обмен</b>Отправляете нужный размер</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2 class="h-sec">Кто за что отвечает</h2>
+    <div class="tblwrap">
+      <table class="tbl">
+        <tr><th>Шаг</th><th>Покупатель</th><th>Сайт</th><th>Вы</th><th>Ozon</th></tr>
+        <tr><td>Выбор пункта выдачи</td><td>выбирает</td><td>показывает карту и сроки</td><td>—</td><td>даёт список пунктов</td></tr>
+        <tr><td>Оплата и чек</td><td>платит</td><td>принимает оплату, выдаёт чек</td><td>—</td><td>—</td></tr>
+        <tr><td>Сборка заказа</td><td>—</td><td>передаёт заказ в кабинет</td><td><b>собирает и упаковывает</b></td><td>—</td></tr>
+        <tr><td>Этикетка</td><td>—</td><td>—</td><td><b>печатает</b></td><td>формирует PDF</td></tr>
+        <tr><td>Доставка</td><td>—</td><td>показывает статус</td><td>передаёт отправление</td><td><b>везёт</b></td></tr>
+        <tr><td>Выдача и примерка</td><td>получает</td><td>—</td><td>—</td><td><b>выдаёт</b></td></tr>
+        <tr><td>Отказ в пункте</td><td>отказывается</td><td>меняет статус</td><td>принимает товар назад</td><td><b>возвращает деньги</b></td></tr>
+        <tr><td>Возврат после получения</td><td>оформляет заявку</td><td>ведёт заявку</td><td><b>согласовывает и возвращает деньги</b></td><td>везёт обратно</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2 class="h-sec">На чём это технически держится</h2>
+    <div class="g g2">
+      <div class="card">
+        <div class="h3">Методы Ozon Seller API</div>
+        <div class="kv">
+          <dt>v1/delivery/check</dt><dd>доступна ли доставка этому покупателю (по телефону)</dd>
+          <dt>v1/delivery/map</dt><dd>карта пунктов выдачи с кластерами</dd>
+          <dt>v1/delivery/point/list</dt><dd>список пунктов, если рисуем карту сами</dd>
+          <dt>v1/delivery/point/info</dt><dd>адрес, режим работы, как добраться</dd>
+          <dt>v2/posting/fbs/package-label</dt><dd>PDF этикетки для отправления</dd>
+        </div>
+      </div>
+      <div class="card">
+        <div class="h3">Что должно быть у вас, чтобы это включилось</div>
+        <ol class="small muted" style="padding-left:18px; margin:0;">
+          <li>Кабинет продавца Ozon. Карточки товаров должны быть заведены — витрину при этом можно скрыть, торговать на Ozon не обязательно.</li>
+          <li>Заявка на Ozon Доставку в кабинете и <b>анкета по информационной безопасности</b> — подавать в начале проекта, срок согласования не гарантирован.</li>
+          <li>Частное приложение в Ozon: Client ID и API-key для интеграции.</li>
+          <li>Схема работы: FBS — заказы собираются на ваших складах, Ozon только везёт.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="card card--fill mt16">
+      <div class="small mb0">
+        Готового модуля Ozon Доставки под WordPress не существует — только API и справочник методов.
+        Карта пунктов на кассе, расчёт срока, передача заказа и обратные статусы программируются.
+        Ozon Pay — наоборот, готовый плагин, ставится за час.
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="assets/proto.js"></script>
+</body>
+</html>

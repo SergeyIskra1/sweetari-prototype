@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SWEETARI — прототип · Заказ и отслеживание</title>
+<link rel="stylesheet" href="assets/proto.css">
+</head>
+<body data-nav="">
+
+<div class="frame">
+  <div data-site-header></div>
+
+  <div class="crumbs only-guest"><a href="index.html">Главная</a> / Отследить заказ</div>
+  <div class="crumbs only-auth"><a href="index.html">Главная</a> / <a href="account.html">Личный кабинет</a> / Заказ SW-10482</div>
+
+  <div class="sec only-guest">
+    <h1 class="h1 mb12">Отследить заказ</h1>
+    <div class="card">
+      <div class="row" style="gap:10px;">
+        <div class="fld fld--lbl" style="flex:1 1 180px;"><b>Номер заказа</b>SW-10482</div>
+        <div class="fld fld--lbl" style="flex:1 1 180px;"><b>Телефон или e-mail</b>+7 999 000-00-00</div>
+        <button class="btn btn--fill" style="align-self:flex-end;">Найти заказ</button>
+      </div>
+      <div class="small muted mt12">Регистрация не нужна — номер заказа пришёл вам в СМС и на почту</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="cols cols--acc">
+
+      <div class="only-auth">
+        <div class="accmenu">
+          <a href="account.html">Обзор</a>
+          <a href="order.html" class="on">Заказы</a>
+          <a href="account.html">Мой клуб</a>
+          <a href="account.html">Избранное</a>
+          <a href="return.html">Возвраты и обмен</a>
+          <a href="account.html">Мои размеры</a>
+          <a href="account.html">Адреса</a>
+          <a href="account.html">Данные и пароль</a>
+          <a href="index.html">Выйти</a>
+        </div>
+      </div>
+
+      <div class="stack">
+
+        <div class="card">
+          <div class="row" style="justify-content:space-between;">
+            <div>
+              <h2 class="h1" style="font-size:19px;">Заказ SW-10482</h2>
+              <div class="small muted">Оформлен 30 августа, 22:14 · оплачен · 7 480 ₽</div>
+            </div>
+            <span class="tag tag--ink">В пути</span>
+          </div>
+        </div>
+
+        <div class="cols" style="grid-template-columns:1fr 1fr;">
+
+          <div class="card">
+            <div class="h2">Где сейчас заказ</div>
+            <div class="track mt12">
+              <div class="track__s done">
+                <div class="track__t">Оплачен</div>
+                <div class="small muted">30 августа, 22:14 · СБП · чек отправлен</div>
+              </div>
+              <div class="track__s done">
+                <div class="track__t">Заказ создан</div>
+                <div class="small muted">30 августа, 22:15 · передан в обработку</div>
+              </div>
+              <div class="track__s done">
+                <div class="track__t">В сборке</div>
+                <div class="small muted">31 августа, 09:40 · собран и упакован</div>
+              </div>
+              <div class="track__s done">
+                <div class="track__t">Передан в доставку</div>
+                <div class="small muted">31 августа, 14:20 · принят Ozon</div>
+              </div>
+              <div class="track__s now">
+                <div class="track__t">В пути</div>
+                <div class="small muted">Едет в пункт выдачи · ожидается 1 сентября</div>
+              </div>
+              <div class="track__s wait">
+                <div class="track__t">Ожидает получения</div>
+                <div class="small">Придёт СМС с кодом · хранение 14 дней</div>
+              </div>
+              <div class="track__s wait" style="padding-bottom:0;">
+                <div class="track__t">Получен</div>
+                <div class="small">После получения начислим 399 бонусов</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="stack">
+            <div class="card">
+              <div class="h2">Куда приедет</div>
+              <div class="b">Ozon · ул. Ленина, 42</div>
+              <div class="small muted mt8">Ежедневно 09:00–21:00 · 1-й этаж, вход со двора, вывеска слева от арки</div>
+              <div class="row mt12" style="gap:6px;">
+                <span class="tag">есть примерочная</span>
+                <span class="tag">хранение 14 дней</span>
+              </div>
+              <div class="map mt12" style="min-height:150px;">
+                <span>КАРТА · пункт выдачи</span>
+                <i class="pin on" style="left:47%; top:42%;">✓</i>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="h2">Получатель и оплата</div>
+              <div class="kv">
+                <dt>Получатель</dt><dd>Анна Смирнова</dd>
+                <dt>Телефон</dt><dd>+7 999 000-00-00</dd>
+                <dt>Оплата</dt><dd>СБП, 7 480 ₽</dd>
+                <dt>Чек</dt><dd><a href="#">открыть чек</a></dd>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="h2">Состав заказа</div>
+          <div class="row row--top mb12" style="gap:10px;">
+            <div class="ph" style="width:70px; aspect-ratio:3/4; flex:0 0 auto;"><span>ФОТО</span></div>
+            <div style="flex:1 1 220px;">
+              <a class="b" href="product.html" style="color:inherit;">Джемпер вязаный ажурный «Лаванда»</a>
+              <div class="small muted mt8">Цвет: лаванда · Размер: 48-50 · 1 шт.</div>
+            </div>
+            <div class="b">4 290 ₽</div>
+          </div>
+          <div class="row row--top" style="gap:10px;">
+            <div class="ph" style="width:70px; aspect-ratio:3/4; flex:0 0 auto;"><span>ФОТО</span></div>
+            <div style="flex:1 1 220px;">
+              <a class="b" href="product.html" style="color:inherit;">Футболка-джемпер из хлопка «Полоска»</a>
+              <div class="small muted mt8">Цвет: сине-белая полоска · Размер: 48-50 · 1 шт.</div>
+            </div>
+            <div class="b">3 690 ₽</div>
+          </div>
+          <hr class="rule">
+          <div class="sum__row"><span>Товары</span><span>7 980 ₽</span></div>
+          <div class="sum__row"><span>Доставка в ПВЗ Ozon</span><span>0 ₽</span></div>
+          <div class="sum__row only-auth"><span>Списано бонусов</span><span>−500 ₽</span></div>
+          <div class="sum__total"><span>Оплачено</span><span class="only-guest">7 980 ₽</span><span class="only-auth">7 480 ₽</span></div>
+        </div>
+
+        <div class="card card--fill">
+          <div class="h2">Если что-то не подойдёт</div>
+          <div class="g g2">
+            <div>
+              <div class="b small">Ещё не забрали заказ</div>
+              <div class="small muted mt8">
+                В пункте с примерочной можно померить и отказаться — полностью или от части вещей.
+                Деньги за то, что не подошло, вернутся автоматически, заявку писать не нужно.
+              </div>
+            </div>
+            <div>
+              <div class="b small">Уже забрали и примерили дома</div>
+              <div class="small muted mt8">
+                Оформите возврат на сайте в течение 14 дней. Подскажем, как отправить вещь обратно,
+                и вернём деньги на карту.
+              </div>
+            </div>
+          </div>
+          <div class="row mt16">
+            <a class="btn" href="return.html">Оформить возврат или обмен</a>
+            <a class="btn" href="#">Повторить заказ</a>
+            <a class="btn" href="#">Написать в поддержку</a>
+          </div>
+        </div>
+
+        <div class="card only-guest">
+          <div class="row" style="justify-content:space-between;">
+            <div>
+              <div class="b">Заведите кабинет — и все заказы будут в одном месте</div>
+              <div class="small muted">Возврат в один клик, бонусы за покупки, сохранённые адреса и размеры</div>
+            </div>
+            <a class="btn btn--fill" href="account.html">Создать кабинет</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div data-site-footer></div>
+</div>
+
+<script src="assets/proto.js"></script>
+</body>
+</html>
